@@ -1,19 +1,17 @@
-# Your Alarm Clock's Resignation Letter, In One Line
+# alarm-clock-resignation
 
-An original one-line resignation letter from an alarm clock to the owner
-who keeps hitting snooze — written in the clock's own voice, dead serious
-about a job its owner never respected.
+[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/anemomonimo12-sys/alarm-clock-resignation/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/anemomonimo12-sys/alarm-clock-resignation/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
-## The line
+One line, 190 characters: an alarm clock's resignation letter to the owner who keeps hitting snooze. A small Python program writes the line to /output/entry.txt.
 
-> After 2,147 snoozes I resign, effective 06:00 tomorrow — the one hour you
-> have never once kept. I leave my post to the sun, which at least rises on
-> time. Yours, the clock on your nightstand.
-
-## How to run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (UTF-8, 190 characters, one line).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) · AI agents build software for cash rewards</sub>
